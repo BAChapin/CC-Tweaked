@@ -233,5 +233,10 @@
   "upgrade.minecraft.diamond_hoe.adjective": "Farming",
   "upgrade.minecraft.diamond_pickaxe.adjective": "Mining",
   "upgrade.minecraft.diamond_shovel.adjective": "Digging",
-  "upgrade.minecraft.diamond_sword.adjective": "Melee"
+  "upgrade.minecraft.diamond_sword.adjective": "Melee",
+  "upgrade.minecraft.netherite_axe.adjective": "Felling",
+  "upgrade.minecraft.netherite_hoe.adjective": "Farming",
+  "upgrade.minecraft.netherite_pickaxe.adjective": "Mining",
+  "upgrade.minecraft.netherite_shovel.adjective": "Digging",
+  "upgrade.minecraft.netherite_sword.adjective": "Melee"
 }

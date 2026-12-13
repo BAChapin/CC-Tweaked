@@ -1,0 +1,7 @@
+{
+  "type": "computercraft:tool",
+  "allowEnchantments": true,
+  "consumeDurability": "when_enchanted",
+  "damageMultiplier": 6.0,
+  "item": "minecraft:netherite_axe"
+}

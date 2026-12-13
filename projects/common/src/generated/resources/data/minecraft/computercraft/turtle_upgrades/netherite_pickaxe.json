@@ -1,0 +1,6 @@
+{
+  "type": "computercraft:tool",
+  "allowEnchantments": true,
+  "consumeDurability": "when_enchanted",
+  "item": "minecraft:netherite_pickaxe"
+}

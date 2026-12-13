@@ -1,1 +1,7 @@
-{"type": "computercraft:tool", "damageMultiplier": 6.0, "item": "minecraft:diamond_axe"}
+{
+  "type": "computercraft:tool",
+  "allowEnchantments": true,
+  "consumeDurability": "when_enchanted",
+  "damageMultiplier": 6.0,
+  "item": "minecraft:diamond_axe"
+}

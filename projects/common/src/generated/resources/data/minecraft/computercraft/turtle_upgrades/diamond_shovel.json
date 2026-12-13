@@ -1,5 +1,7 @@
 {
   "type": "computercraft:tool",
+  "allowEnchantments": true,
   "breakable": "computercraft:turtle_shovel_harvestable",
+  "consumeDurability": "when_enchanted",
   "item": "minecraft:diamond_shovel"
 }

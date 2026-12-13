@@ -1,1 +1,6 @@
-{"type": "computercraft:tool", "item": "minecraft:diamond_pickaxe"}
+{
+  "type": "computercraft:tool",
+  "allowEnchantments": true,
+  "consumeDurability": "when_enchanted",
+  "item": "minecraft:diamond_pickaxe"
+}

@@ -362,7 +362,7 @@ class Turtle_Test {
             val turtle = helper.getBlockEntity(BlockPos(2, 2, 2), ModRegistry.BlockEntities.TURTLE_NORMAL.get()).access
             val upgrade = turtle.getUpgrade(TurtleSide.LEFT)
             assertEquals(
-                TurtleUpgrades.instance().get("cctest:netherite_pickaxe"),
+                TurtleUpgrades.instance().get("minecraft:netherite_pickaxe"),
                 upgrade,
                 "Upgrade is a netherite pickaxe",
             )

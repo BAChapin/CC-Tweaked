@@ -1,6 +1,8 @@
 {
   "type": "computercraft:tool",
+  "allowEnchantments": true,
   "breakable": "computercraft:turtle_sword_harvestable",
+  "consumeDurability": "when_enchanted",
   "damageMultiplier": 9.0,
   "item": "minecraft:diamond_sword"
 }

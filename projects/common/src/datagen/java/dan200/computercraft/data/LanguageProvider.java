@@ -124,6 +124,11 @@ public final class LanguageProvider implements DataProvider {
         add("upgrade.minecraft.diamond_pickaxe.adjective", "Mining");
         add("upgrade.minecraft.diamond_axe.adjective", "Felling");
         add("upgrade.minecraft.diamond_hoe.adjective", "Farming");
+        add("upgrade.minecraft.netherite_sword.adjective", "Melee");
+        add("upgrade.minecraft.netherite_shovel.adjective", "Digging");
+        add("upgrade.minecraft.netherite_pickaxe.adjective", "Mining");
+        add("upgrade.minecraft.netherite_axe.adjective", "Felling");
+        add("upgrade.minecraft.netherite_hoe.adjective", "Farming");
         add("upgrade.minecraft.crafting_table.adjective", "Crafty");
         add("upgrade.computercraft.wireless_modem_normal.adjective", "Wireless");
         add("upgrade.computercraft.wireless_modem_advanced.adjective", "Ender");
